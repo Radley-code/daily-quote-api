@@ -10,7 +10,14 @@ const quotes = [
   "In order to be irreplaceable, one must always be different. – Coco Chanel",
   "Simplicity is the soul of efficiency. – Austin Freeman",
   "Make it work, make it right, make it fast. – Kent Beck",
-  "The best error message is the one that never shows up. – Thomas Fuchs"
+  "The best error message is the one that never shows up. – Thomas Fuchs",
+  "Any fool can write code that a computer can understand. Good programmers write code that humans can understand. – Martin Fowler",
+  "Programming isn't about what you know; it's about what you can figure out. – Chris Pine",
+  "The most disastrous thing that you can ever learn is your first programming language. – Alan Kay",
+  "Talk is cheap. Show me the code. – Linus Torvalds",
+  "Programs must be written for people to read, and only incidentally for machines to execute. – Harold Abelson",
+  "The function of good software is to make the complex appear to be simple. – Grady Booch",
+  "Before software can be reusable it first has to be usable. – Ralph Johnson"
 ];
 
 app.get('/', (req, res) => {
